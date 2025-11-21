@@ -1,0 +1,5 @@
+train: images/train
+val: images/val
+
+nc: 4
+names: ['fall_back', 'fall_side', 'fall_sit', 'normal']
